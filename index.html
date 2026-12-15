@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>デザインサンプル比較｜日帰りサービス花きりん古河 公式Webページ</title>
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --card: #ffffff;
+      --ink: #222528;
+      --muted: #5a6066;
+      --accent: #3c6e47;
+      --border: #e1dfd6;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+    }
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+    }
+    header p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding: 20px 24px 12px;
+      max-width: 1288px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.is-active {
+      border-color: var(--accent);
+      box-shadow: 0 6px 20px rgba(60, 110, 71, 0.14);
+    }
+    .card-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: #eef4ea;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+    .card p {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .swatches {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .swatch {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+    }
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      padding-top: 10px;
+      border-top: 1px solid #f0eee6;
+    }
+    .card-actions a {
+      color: #0b66c3;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .card-actions a:hover { text-decoration: underline; }
+
+    .viewer-shell {
+      max-width: 1240px;
+      margin: 12px auto 40px;
+      padding: 0 24px;
+    }
+    .viewer-toolbar {
+      background: #272c30;
+      color: #fff;
+      border-radius: 12px 12px 0 0;
+      padding: 10px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+    .vp-btns {
+      display: flex;
+      gap: 8px;
+    }
+    .vp-btns button {
+      border: 1px solid rgba(255,255,255,0.3);
+      background: transparent;
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .vp-btns button.is-active {
+      background: #f1c232;
+      color: #222;
+      border-color: #f1c232;
+    }
+    .viewer-stage {
+      background: #dfe3e6;
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 12px 12px;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+    }
+    iframe {
+      width: 100%;
+      height: 76vh;
+      min-height: 620px;
+      border: 1px solid #c5cbd0;
+      border-radius: 8px;
+      background: #fff;
+      transition: width 0.2s ease;
+    }
+    iframe.is-mobile {
+      width: 390px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+    }
+
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>日帰りサービス花きりん古河（ウェルビー株式会社）公式Webページ デザインサンプル比較</h1>
+      <p>参考トンマナ：グループ内「花きりんKids（wellbee.biz/kids/annai.html）」の温かみ・クリーム地・若草色・4色ロゴ・波型区切りをベースに3案を作成しました。カードをクリックしてプレビューを切り替えられます。</p>
+    </div>
+  </header>
+
+  <section class="cards" aria-label="サンプル一覧">
+    <article class="card is-active" data-src="samples/sample-a-classic.html" data-label="サンプルA：グループ統一・王道アットホーム案">
+      <div>
+        <span class="card-badge">サンプル A（最も忠実）</span>
+        <h2>グループ統一・王道アットホーム案</h2>
+        <p>花きりんKidsのパステル装飾ライン・クリームヘッダー・4色ロゴ・波型区切り・黄金ピルボタン・SP下部2ボタンを忠実に踏襲。グループ一体感と親しみやすさを最優先。</p>
+        <div class="swatches" title="カラーパレット">
+          <span class="swatch" style="background:#fffcf4"></span>
+          <span class="swatch" style="background:#85be22"></span>
+          <span class="swatch" style="background:#f1c232"></span>
+          <span class="swatch" style="background:#00a0e9"></span>
+          <span class="swatch" style="background:#e54e47"></span>
+          <span class="swatch" style="background:#f2f8eb"></span>
+        </div>
+      </div>
+      <div class="card-actions">
+        <span>プレビュー表示中</span>
+        <a href="samples/sample-a-classic.html" target="_blank">別タブで全画面表示 ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-src="samples/sample-b-warm.html" data-label="サンプルB：落ち着いた和モダン・シニア安心案">
+      <div>
+        <span class="card-badge">サンプル B（シニア・家族・ケアマネ重視）</span>
+        <h2>落ち着いた和モダン・シニア安心案</h2>
+        <p>花きりんの優しさを保ちつつ彩度を落ち着かせ、文字サイズ切替（標準/大）・事業所クイック案内・ベージュのFAQアコーディオンで信頼感と読みやすさを高めた案。</p>
+        <div class="swatches" title="カラーパレット">
+          <span class="swatch" style="background:#faf7f0"></span>
+          <span class="swatch" style="background:#3c6e47"></span>
+          <span class="swatch" style="background:#d49b1a"></span>
+          <span class="swatch" style="background:#c85a4d"></span>
+          <span class="swatch" style="background:#eff5e9"></span>
+          <span class="swatch" style="background:#f3eedd"></span>
+        </div>
+      </div>
+      <div class="card-actions">
+        <span>クリックして切替</span>
+        <a href="samples/sample-b-warm.html" target="_blank">別タブで全画面表示 ↗</a>
+      </div>
+    </article>
+
+    <article class="card" data-src="samples/sample-c-active.html" data-label="サンプルC：明るく前向き・選べる楽しさ強調案">
+      <div>
+        <span class="card-badge">サンプル C（独自性・活気重視）</span>
+        <h2>明るく前向き・選べる楽しさ強調案</h2>
+        <p>「自分で選ぶと毎日が前向きになる」を前面に押し出し、4色アクセント＋タブ切替式の選べる活動紹介・実績カード・ケアマネ向け一覧表で魅力を現代的に訴求。</p>
+        <div class="swatches" title="カラーパレット">
+          <span class="swatch" style="background:#fffcf4"></span>
+          <span class="swatch" style="background:#7cb518"></span>
+          <span class="swatch" style="background:#f1c232"></span>
+          <span class="swatch" style="background:#0099df"></span>
+          <span class="swatch" style="background:#e54e47"></span>
+          <span class="swatch" style="background:#28bc7d"></span>
+        </div>
+      </div>
+      <div class="card-actions">
+        <span>クリックして切替</span>
+        <a href="samples/sample-c-active.html" target="_blank">別タブで全画面表示 ↗</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="viewer-shell">
+    <div class="viewer-toolbar">
+      <strong id="viewerTitle">サンプルA：グループ統一・王道アットホーム案</strong>
+      <div class="vp-btns">
+        <button type="button" id="vpDesktop" class="is-active">PC表示</button>
+        <button type="button" id="vpMobile">スマホ表示 (390px)</button>
+      </div>
+    </div>
+    <div class="viewer-stage">
+      <iframe id="previewFrame" src="samples/sample-a-classic.html" title="サンプルプレビュー"></iframe>
+    </div>
+  </section>
+
+  <script>
+    const cards = document.querySelectorAll('.card');
+    const frame = document.getElementById('previewFrame');
+    const title = document.getElementById('viewerTitle');
+
+    cards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (e.target.tagName === 'A') return;
+        cards.forEach(c => {
+          c.classList.remove('is-active');
+          c.querySelector('.card-actions span').textContent = 'クリックして切替';
+        });
+        card.classList.add('is-active');
+        card.querySelector('.card-actions span').textContent = 'プレビュー表示中';
+        frame.src = card.dataset.src;
+        title.textContent = card.dataset.label;
+      });
+    });
+
+    const vpDesktop = document.getElementById('vpDesktop');
+    const vpMobile = document.getElementById('vpMobile');
+    vpDesktop.addEventListener('click', () => {
+      frame.classList.remove('is-mobile');
+      vpDesktop.classList.add('is-active');
+      vpMobile.classList.remove('is-active');
+    });
+    vpMobile.addEventListener('click', () => {
+      frame.classList.add('is-mobile');
+      vpMobile.classList.add('is-active');
+      vpDesktop.classList.remove('is-active');
+    });
+  </script>
+</body>
+</html>
