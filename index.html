@@ -3,287 +3,1504 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>デザインサンプル比較｜日帰りサービス花きりん古河 公式Webページ</title>
+  <title>日帰りサービス花きりん古河｜自分で選ぶと毎日が前向きになる（ウェルビー株式会社）</title>
+  <meta name="description" content="茨城県古河市のデイサービス「日帰りサービス花きりん古河」。麻雀・パチンコ・スロット・カラオケ・リバーシ・読書・動画鑑賞・運動から毎日自分で選べる楽しさと、複数メニューのお食事、安心の個浴、経験10年以上の介護福祉士による安心サポート。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="日帰りサービス花きりん古河｜自分で選ぶと毎日が前向きになる">
+  <meta property="og:description" content="茨城県古河市のデイサービス（通所介護）。選べる多彩なアクティビティ、毎日選べる昼食、経験10年以上の介護福祉士による安心ケア。">
+  <meta property="og:image" content="images/exterior.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f6f5f0;
-      --card: #ffffff;
-      --ink: #222528;
-      --muted: #5a6066;
-      --accent: #3c6e47;
-      --border: #e1dfd6;
+      --cream: #fffcf4;
+      --white: #ffffff;
+      --sage: #f2f8eb;
+      --sky-soft: #eef8fe;
+      --yellow-soft: #fff8de;
+      --coral-soft: #fff0ef;
+      --green: #7cb518;
+      --green-cta: #28bc7d;
+      --yellow: #f1c232;
+      --yellow-dark: #d9a411;
+      --blue: #0099df;
+      --coral: #e54e47;
+      --ink: #2b2f33;
+      --ink-muted: #5a626a;
+      --radius: 18px;
+      --max-w: 1080px;
     }
+
     *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-      background: var(--bg);
+      font-family: "Zen Maru Gothic", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
       color: var(--ink);
-      line-height: 1.65;
+      background: var(--white);
     }
-    header {
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-      padding: 20px 24px;
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
     }
-    .wrap {
-      max-width: 1240px;
+    a { color: #0078b5; text-decoration: none; }
+    a:hover { opacity: 0.85; }
+
+    /* Header */
+    .site-header {
+      background: rgba(255, 252, 244, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #f0e8d4;
+      position: sticky;
+      top: 0;
+      z-index: 60;
+    }
+    .header-inner {
+      max-width: var(--max-w);
       margin: 0 auto;
-    }
-    header h1 {
-      margin: 0 0 6px;
-      font-size: 22px;
-    }
-    header p {
-      margin: 0;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      padding: 20px 24px 12px;
-      max-width: 1288px;
-      margin: 0 auto;
-    }
-    .card {
-      background: var(--card);
-      border: 2px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      cursor: pointer;
-      transition: border-color 0.15s, box-shadow 0.15s;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .card.is-active {
-      border-color: var(--accent);
-      box-shadow: 0 6px 20px rgba(60, 110, 71, 0.14);
-    }
-    .card-badge {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 2px 10px;
-      border-radius: 999px;
-      background: #eef4ea;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .card h2 {
-      margin: 0 0 8px;
-      font-size: 17px;
-    }
-    .card p {
-      margin: 0 0 12px;
-      font-size: 13.5px;
-      color: var(--muted);
-    }
-    .swatches {
-      display: flex;
-      gap: 6px;
-      margin-bottom: 12px;
-    }
-    .swatch {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      border: 1px solid rgba(0, 0, 0, 0.12);
-    }
-    .card-actions {
+      padding: 12px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 13px;
-      padding-top: 10px;
-      border-top: 1px solid #f0eee6;
+      gap: 16px;
     }
-    .card-actions a {
-      color: #0b66c3;
-      font-weight: 700;
-      text-decoration: none;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      flex-shrink: 0;
     }
-    .card-actions a:hover { text-decoration: underline; }
+    .brand-title {
+      line-height: 1.2;
+    }
+    .brand-title small {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+    .brand-title strong {
+      font-size: 23px;
+      letter-spacing: 0.03em;
+    }
+    .g-green { color: var(--green); }
+    .g-yellow { color: #f0a818; }
+    .g-blue { color: var(--blue); }
+    .g-coral { color: var(--coral); }
 
-    .viewer-shell {
-      max-width: 1240px;
-      margin: 12px auto 40px;
-      padding: 0 24px;
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
     }
-    .viewer-toolbar {
-      background: #272c30;
+    .nav-links a {
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .nav-links a:hover {
+      background: #fff2cc;
+      opacity: 1;
+    }
+    .nav-cta {
+      background: var(--yellow) !important;
+      color: #fff !important;
+      border-bottom: 3px solid var(--yellow-dark);
+      padding: 9px 16px !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1.5px solid #e5dcc3;
+      background: #fff;
+      color: var(--ink);
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .mobile-nav {
+      display: none;
+      background: var(--cream);
+      border-top: 1px solid #f0e8d4;
+      padding: 12px 20px 18px;
+    }
+    .mobile-nav.is-open {
+      display: block;
+    }
+    .mobile-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+    }
+    .mobile-nav a {
+      display: block;
+      padding: 10px 14px;
+      border-radius: 12px;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 15px;
+      background: #fff;
+      border: 1px solid #f0e8d4;
+    }
+    .mobile-nav a.mobile-cta {
+      background: var(--yellow);
       color: #fff;
-      border-radius: 12px 12px 0 0;
-      padding: 10px 16px;
+      border-color: var(--yellow-dark);
+      text-align: center;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: var(--cream);
+      padding: 48px 20px 88px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 181, 24, 0.14), transparent 70%);
+      top: -120px;
+      right: -80px;
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(241, 194, 50, 0.18), transparent 70%);
+      bottom: -80px;
+      left: -80px;
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .chip {
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .chip-green { background: #e8f5d2; color: #456e08; }
+    .chip-blue  { background: #dcf3fd; color: #006799; }
+    .chip-coral { background: #fde4e2; color: #b8322c; }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .hero h1 mark {
+      background: linear-gradient(transparent 62%, #ffe37d 62%);
+      color: inherit;
+      padding: 0 4px;
+    }
+    .hero-sub {
+      margin: 0 0 26px;
+      font-size: 16px;
+      color: var(--ink-muted);
+    }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 16px;
+      color: #fff;
+      transition: transform 0.12s;
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      opacity: 1;
+    }
+    .btn-yellow {
+      background: var(--yellow);
+      border-bottom: 3px solid var(--yellow-dark);
+    }
+    .btn-emerald {
+      background: var(--green-cta);
+      border-bottom: 3px solid #1c9862;
+    }
+
+    /* Hero Exterior Photo Showcase Card */
+    .hero-photo-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 14px;
+      box-shadow: 0 16px 36px rgba(40, 50, 30, 0.1);
+      border: 2px solid #f0e8d2;
+    }
+    .hero-photo-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 3 / 2;
+      background: #eef4ea;
+    }
+    .hero-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-photo-caption {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(43, 47, 51, 0.78);
+      backdrop-filter: blur(4px);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .hero-mini-tag {
+      border-radius: 12px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--ink);
+    }
+    .t-green { background: var(--sage); }
+    .t-yellow { background: var(--yellow-soft); }
+    .t-blue { background: var(--sky-soft); }
+    .t-coral { background: var(--coral-soft); }
+
+    .wave-bottom {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 44px;
+      line-height: 0;
+    }
+    .wave-bottom svg { width: 100%; height: 100%; }
+
+    /* Highlight Metrics Strip */
+    .metrics-strip {
+      max-width: var(--max-w);
+      margin: -18px auto 0;
+      padding: 0 20px;
+      position: relative;
+      z-index: 4;
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .metric-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 18px 16px;
+      text-align: center;
+      border: 1px solid #e7e4da;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+    }
+    .metric-card .num {
+      display: block;
+      font-family: "Zen Kaku Gothic New", sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1.25;
+    }
+    .metric-card:nth-child(2) .num { color: #e29e0e; }
+    .metric-card:nth-child(3) .num { color: var(--blue); }
+    .metric-card:nth-child(4) .num { color: var(--coral); }
+    .metric-card .lbl {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 700;
+    }
+
+    /* Sections */
+    .section {
+      padding: 68px 20px;
+    }
+    .section.bg-sage { background: var(--sage); }
+    .section.bg-cream { background: var(--cream); }
+    .wrap { max-width: var(--max-w); margin: 0 auto; }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .heading .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--green);
+      padding: 3px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.08em;
+    }
+    .heading h2 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 32px);
+      color: var(--ink);
+    }
+    .heading .sub {
+      margin: 10px 0 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Interactive Activity Tabs */
+    .tab-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .tab-btn {
+      border: 2px solid #dfe5d5;
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tab-btn:hover {
+      border-color: var(--green);
+    }
+    .tab-btn.is-active {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(124, 181, 24, 0.25);
+    }
+    .tab-panel {
+      display: none;
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      border: 2px solid #e6eed8;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.04);
+    }
+    .tab-panel.is-active {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .tab-panel h3 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+    .tab-badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .tab-badge {
+      background: var(--yellow-soft);
+      color: #7d5900;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 8px;
+    }
+    .tab-visual {
+      background: linear-gradient(135deg, var(--sage), var(--yellow-soft));
+      border-radius: 16px;
+      padding: 14px;
+      text-align: center;
+    }
+    .tab-photo-main {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+    .tab-photo-main.pos-training {
+      aspect-ratio: 4 / 3;
+      object-position: center 45%;
+    }
+    .tab-photo-subgrid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .tab-photo-sub {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 3 / 2;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+    .tab-photo-sub img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .tab-photo-sub span {
+      position: absolute;
+      left: 8px;
+      bottom: 6px;
+      background: rgba(43, 47, 51, 0.74);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .tab-visual-caption {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Facility Photo Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .gallery-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #ece4cf;
+      box-shadow: 0 6px 18px rgba(40, 50, 30, 0.05);
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      text-align: left;
+      padding: 0;
+      font-family: inherit;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(40, 50, 30, 0.1);
+    }
+    .gallery-thumb {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      background: #eef4ea;
+    }
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+    .gallery-card:hover .gallery-thumb img {
+      transform: scale(1.04);
+    }
+    .gallery-thumb img.pos-training {
+      object-position: center 45%;
+    }
+    .gallery-body {
+      padding: 12px 14px 14px;
+    }
+    .gallery-body strong {
+      display: block;
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .gallery-body span {
+      display: block;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    /* Lightbox Dialog */
+    dialog.lightbox {
+      border: none;
+      border-radius: 20px;
+      padding: 0;
+      max-width: min(920px, 94vw);
+      width: 100%;
+      background: #1f2428;
+      color: #fff;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    dialog.lightbox::backdrop {
+      background: rgba(15, 20, 24, 0.78);
+      backdrop-filter: blur(4px);
+    }
+    .lightbox-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 18px;
+      background: rgba(255, 255, 255, 0.06);
+      gap: 12px;
+    }
+    .lightbox-title {
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .lightbox-close {
+      border: none;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.26);
+    }
+    .lightbox-stage {
+      background: #111518;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 70vh;
+    }
+    .lightbox-stage img {
+      max-height: 70vh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    .lightbox-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 18px;
+      font-size: 14px;
+      color: #d7dee4;
+    }
+    .lightbox-nav {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .lightbox-nav button {
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: transparent;
+      color: #fff;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lightbox-nav button:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Meal, Bathing & Care Cards */
+    .split-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .info-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 28px;
+      border: 1px solid #e3e8d8;
+    }
+    .info-card h3 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .icon-dot {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .bath-feature {
+      margin-top: 24px;
+      background: #fff;
+      border-radius: 20px;
+      padding: 24px;
+      border: 1px solid #e3e8d8;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .bath-feature img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+    .bath-feature h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .bath-feature p {
+      margin: 0 0 12px;
+    }
+
+    /* Care Manager Quick Box + Details */
+    .cm-box {
+      background: #fff;
+      border-radius: 20px;
+      border: 2px solid #bce4f8;
+      overflow: hidden;
+    }
+    .cm-head {
+      background: var(--sky-soft);
+      padding: 16px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 10px;
-      font-size: 13.5px;
     }
-    .vp-btns {
-      display: flex;
-      gap: 8px;
+    .cm-head strong {
+      font-size: 18px;
+      color: #006699;
     }
-    .vp-btns button {
-      border: 1px solid rgba(255,255,255,0.3);
-      background: transparent;
-      color: #fff;
-      padding: 5px 12px;
-      border-radius: 6px;
-      cursor: pointer;
+    .cm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .cm-row {
+      padding: 14px 24px;
+      border-top: 1px solid #e6f2f8;
+      border-right: 1px solid #e6f2f8;
+    }
+    .cm-row dt {
       font-size: 12.5px;
       font-weight: 700;
+      color: #0077b3;
+      margin-bottom: 2px;
     }
-    .vp-btns button.is-active {
-      background: #f1c232;
-      color: #222;
-      border-color: #f1c232;
-    }
-    .viewer-stage {
-      background: #dfe3e6;
-      border: 1px solid var(--border);
-      border-top: none;
-      border-radius: 0 0 12px 12px;
-      padding: 16px;
-      display: flex;
-      justify-content: center;
-    }
-    iframe {
-      width: 100%;
-      height: 76vh;
-      min-height: 620px;
-      border: 1px solid #c5cbd0;
-      border-radius: 8px;
-      background: #fff;
-      transition: width 0.2s ease;
-    }
-    iframe.is-mobile {
-      width: 390px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+    .cm-row dd {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
     }
 
-    @media (max-width: 900px) {
-      .cards { grid-template-columns: 1fr; }
+    /* Statutory Document Banner (重要事項説明書) */
+    .doc-banner {
+      margin-top: 22px;
+      background: var(--sky-soft);
+      border: 1.5px solid #bce4f8;
+      border-radius: 18px;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .doc-banner-info strong {
+      display: block;
+      font-size: 17px;
+      color: #005b8a;
+      margin-bottom: 2px;
+    }
+    .doc-banner-info span {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .btn-doc {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border-bottom: 3px solid #0074ab;
+      transition: transform 0.12s;
+      white-space: nowrap;
+    }
+    .btn-doc:hover {
+      transform: translateY(-2px);
+      opacity: 1;
+    }
+
+    /* Company & Group */
+    .company-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .corp-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 24px;
+      border: 1px solid #dce6ce;
+    }
+    .corp-card h3 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: #366814;
+    }
+    .corp-meta {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+    }
+    .corp-meta li {
+      padding: 5px 0;
+      border-bottom: 1px dashed #e6e6de;
+    }
+    .corp-meta li:last-child { border-bottom: none; }
+
+    /* Contact Banner */
+    .contact-card {
+      background: linear-gradient(135deg, #fffcf4 0%, #f2f8eb 100%);
+      border: 2px solid #e2dfb8;
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .contact-card h2 {
+      margin: 0 0 10px;
+      font-size: 26px;
+    }
+    .tel-display {
+      font-family: "Zen Kaku Gothic New", sans-serif;
+      font-size: clamp(28px, 4.5vw, 38px);
+      font-weight: 700;
+      color: var(--coral);
+      margin: 12px 0 8px;
+    }
+    .tel-display a { color: var(--coral); }
+
+    footer {
+      background: #2b2f33;
+      color: #cfd6dc;
+      padding: 32px 20px;
+      text-align: center;
+      font-size: 13.5px;
+    }
+    footer a { color: #f7d358; }
+
+    /* Mobile Sticky CTA Bar */
+    .mobile-sticky-bar {
+      display: none;
+    }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 820px) {
+      .hero-inner,
+      .tab-panel.is-active,
+      .split-cards,
+      .bath-feature,
+      .cm-grid,
+      .company-cards {
+        grid-template-columns: 1fr;
+      }
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .tab-panel {
+        padding: 20px;
+      }
+      body {
+        padding-bottom: 66px;
+      }
+      .mobile-sticky-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(255, 252, 244, 0.96);
+        backdrop-filter: blur(8px);
+        border-top: 1px solid #e7dec7;
+        padding: 8px 12px;
+        z-index: 70;
+      }
+      .mobile-sticky-bar a {
+        text-align: center;
+        padding: 10px 8px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 14px;
+        color: #fff;
+      }
+      .mobile-sticky-bar .sp-tel {
+        background: var(--yellow);
+        border-bottom: 2px solid var(--yellow-dark);
+      }
+      .mobile-sticky-bar .sp-gallery {
+        background: var(--green-cta);
+        border-bottom: 2px solid #1c9862;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-highlights {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <h1>日帰りサービス花きりん古河（ウェルビー株式会社）公式Webページ デザインサンプル比較</h1>
-      <p>参考トンマナ：グループ内「花きりんKids（wellbee.biz/kids/annai.html）」の温かみ・クリーム地・若草色・4色ロゴ・波型区切りをベースに3案を作成しました。カードをクリックしてプレビューを切り替えられます。</p>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#fff8de"/>
+          <path d="M25 53 L27 30 C23 29 19 25 19 20 C19 15 24 12 31 13 L35 9 C36 7 39 9 38 12 L37 15 C41 17 42 20 42 23 C42 27 39 30 35 31 L37 53 Z" fill="#ffe135" stroke="#5a4510" stroke-width="2.2"/>
+          <circle cx="27" cy="20" r="2.2" fill="#2b2f33"/>
+          <circle cx="32" cy="37" r="3.4" fill="#e54e47"/>
+          <circle cx="31" cy="46" r="3" fill="#7cb518"/>
+        </svg>
+        <div class="brand-title">
+          <small>古河市の通所介護｜ウェルビー株式会社</small>
+          <strong><span class="g-green">花</span><span class="g-yellow">き</span><span class="g-blue">り</span><span class="g-coral">ん</span>古河</strong>
+        </div>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-links">
+          <li><a href="#activities">選べる楽しみ</a></li>
+          <li><a href="#gallery">施設・設備</a></li>
+          <li><a href="#quality">食事・入浴・体制</a></li>
+          <li><a href="#guide">ご利用案内</a></li>
+          <li><a href="#company">運営会社</a></li>
+          <li><a href="#contact" class="nav-cta">見学・お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">☰</button>
     </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="モバイルナビゲーション">
+      <ul>
+        <li><a href="#activities">選べる楽しみ</a></li>
+        <li><a href="#gallery">施設・設備のご紹介</a></li>
+        <li><a href="#quality">食事・入浴・専門体制</a></li>
+        <li><a href="#guide">ご利用案内・事業所概要</a></li>
+        <li><a href="#company">運営会社・姉妹施設</a></li>
+        <li><a href="#contact" class="mobile-cta">見学・お問い合わせ（0280-33-7301）</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <section class="cards" aria-label="サンプル一覧">
-    <article class="card is-active" data-src="samples/sample-a-classic.html" data-label="サンプルA：グループ統一・王道アットホーム案">
+  <section id="top" class="hero">
+    <div class="hero-inner">
       <div>
-        <span class="card-badge">サンプル A（最も忠実）</span>
-        <h2>グループ統一・王道アットホーム案</h2>
-        <p>花きりんKidsのパステル装飾ライン・クリームヘッダー・4色ロゴ・波型区切り・黄金ピルボタン・SP下部2ボタンを忠実に踏襲。グループ一体感と親しみやすさを最優先。</p>
-        <div class="swatches" title="カラーパレット">
-          <span class="swatch" style="background:#fffcf4"></span>
-          <span class="swatch" style="background:#85be22"></span>
-          <span class="swatch" style="background:#f1c232"></span>
-          <span class="swatch" style="background:#00a0e9"></span>
-          <span class="swatch" style="background:#e54e47"></span>
-          <span class="swatch" style="background:#f2f8eb"></span>
+        <div class="hero-chips">
+          <span class="chip chip-green">2026年7月7日 開設</span>
+          <span class="chip chip-blue">茨城県古河市鴻巣</span>
+          <span class="chip chip-coral">定員20名・平日営業</span>
+        </div>
+        <h1><mark>自分で選ぶ</mark>と、<br>毎日が前向きになる。</h1>
+        <p class="hero-sub">
+          麻雀・パチンコ・スロット・カラオケ・リバーシ・読書・動画鑑賞・運動。<br>
+          複数メニューから毎日選べるお食事と、全員介護福祉士（経験10年以上）の安心ケアで、「また明日も行きたい」と思えるデイサービスを目指しています。
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-pill btn-yellow">電話で相談・見学予約</a>
+          <a href="#activities" class="btn-pill btn-emerald">選べるアクティビティを見る</a>
         </div>
       </div>
-      <div class="card-actions">
-        <span>プレビュー表示中</span>
-        <a href="samples/sample-a-classic.html" target="_blank">別タブで全画面表示 ↗</a>
-      </div>
-    </article>
 
-    <article class="card" data-src="samples/sample-b-warm.html" data-label="サンプルB：落ち着いた和モダン・シニア安心案">
-      <div>
-        <span class="card-badge">サンプル B（シニア・家族・ケアマネ重視）</span>
-        <h2>落ち着いた和モダン・シニア安心案</h2>
-        <p>花きりんの優しさを保ちつつ彩度を落ち着かせ、文字サイズ切替（標準/大）・事業所クイック案内・ベージュのFAQアコーディオンで信頼感と読みやすさを高めた案。</p>
-        <div class="swatches" title="カラーパレット">
-          <span class="swatch" style="background:#faf7f0"></span>
-          <span class="swatch" style="background:#3c6e47"></span>
-          <span class="swatch" style="background:#d49b1a"></span>
-          <span class="swatch" style="background:#c85a4d"></span>
-          <span class="swatch" style="background:#eff5e9"></span>
-          <span class="swatch" style="background:#f3eedd"></span>
+      <div class="hero-photo-card">
+        <div class="hero-photo-frame">
+          <img src="images/exterior.webp" alt="日帰りサービス花きりん古河の施設外観と屋根付きエントランス" width="1536" height="1024" fetchpriority="high">
+          <span class="hero-photo-caption">雨の日も安心な屋根付きエントランス</span>
         </div>
-      </div>
-      <div class="card-actions">
-        <span>クリックして切替</span>
-        <a href="samples/sample-b-warm.html" target="_blank">別タブで全画面表示 ↗</a>
-      </div>
-    </article>
-
-    <article class="card" data-src="samples/sample-c-active.html" data-label="サンプルC：明るく前向き・選べる楽しさ強調案">
-      <div>
-        <span class="card-badge">サンプル C（独自性・活気重視）</span>
-        <h2>明るく前向き・選べる楽しさ強調案</h2>
-        <p>「自分で選ぶと毎日が前向きになる」を前面に押し出し、4色アクセント＋タブ切替式の選べる活動紹介・実績カード・ケアマネ向け一覧表で魅力を現代的に訴求。</p>
-        <div class="swatches" title="カラーパレット">
-          <span class="swatch" style="background:#fffcf4"></span>
-          <span class="swatch" style="background:#7cb518"></span>
-          <span class="swatch" style="background:#f1c232"></span>
-          <span class="swatch" style="background:#0099df"></span>
-          <span class="swatch" style="background:#e54e47"></span>
-          <span class="swatch" style="background:#28bc7d"></span>
+        <div class="hero-highlights">
+          <div class="hero-mini-tag t-green">🀄 麻雀・リバーシで楽しく交流</div>
+          <div class="hero-mini-tag t-yellow">🎰 パチンコ・スロットで気分転換</div>
+          <div class="hero-mini-tag t-coral">🎤 本格DAMカラオケ＆動画鑑賞</div>
+          <div class="hero-mini-tag t-blue">🛁 安心の個浴＆毎日選べる昼食</div>
         </div>
-      </div>
-      <div class="card-actions">
-        <span>クリックして切替</span>
-        <a href="samples/sample-c-active.html" target="_blank">別タブで全画面表示 ↗</a>
-      </div>
-    </article>
-  </section>
-
-  <section class="viewer-shell">
-    <div class="viewer-toolbar">
-      <strong id="viewerTitle">サンプルA：グループ統一・王道アットホーム案</strong>
-      <div class="vp-btns">
-        <button type="button" id="vpDesktop" class="is-active">PC表示</button>
-        <button type="button" id="vpMobile">スマホ表示 (390px)</button>
       </div>
     </div>
-    <div class="viewer-stage">
-      <iframe id="previewFrame" src="samples/sample-a-classic.html" title="サンプルプレビュー"></iframe>
+
+    <div class="wave-bottom" aria-hidden="true">
+      <svg viewBox="0 0 1200 44" preserveAspectRatio="none">
+        <path d="M0,22 Q40,0 80,22 T160,22 T240,22 T320,22 T400,22 T480,22 T560,22 T640,22 T720,22 T800,22 T880,22 T960,22 T1040,22 T1120,22 T1200,22 L1200,44 L0,44 Z" fill="#ffffff"/>
+      </svg>
     </div>
   </section>
+
+  <!-- Highlight Metrics -->
+  <div class="metrics-strip">
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <span class="num">100%</span>
+        <span class="lbl">介護職員全員が介護福祉士<br>（全員 経験10年以上）</span>
+      </div>
+      <div class="metric-card">
+        <span class="num">7種類+</span>
+        <span class="lbl">その日の気分で選べる<br>多彩なアクティビティ</span>
+      </div>
+      <div class="metric-card">
+        <span class="num">650円</span>
+        <span class="lbl">複数メニューから毎日選べる<br>こだわりの昼食（実費）</span>
+      </div>
+      <div class="metric-card">
+        <span class="num">127㎡</span>
+        <span class="lbl">定員20名でゆったり過ごせる<br>食堂・機能訓練室</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Interactive Activities Tabs -->
+    <section id="activities" class="section">
+      <div class="wrap">
+        <div class="heading">
+          <span class="pill">SELECTABLE ACTIVITIES</span>
+          <h2>花きりん古河の「選べる楽しみ」</h2>
+          <p class="sub">その日の気分や体調に合わせて、過ごし方を毎日ご自身で選べます。</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="選べるアクティビティカテゴリ">
+          <button type="button" class="tab-btn is-active" id="tab-t1" data-tab="t1" role="tab" aria-selected="true" aria-controls="t1">🀄 仲間と楽しむ</button>
+          <button type="button" class="tab-btn" id="tab-t2" data-tab="t2" role="tab" aria-selected="false" aria-controls="t2">🎰 ワクワク気分転換</button>
+          <button type="button" class="tab-btn" id="tab-t3" data-tab="t3" role="tab" aria-selected="false" aria-controls="t3">📺 ゆったりマイペース</button>
+          <button type="button" class="tab-btn" id="tab-t4" data-tab="t4" role="tab" aria-selected="false" aria-controls="t4">🚴 元気を保つ運動</button>
+        </div>
+
+        <div class="tab-panel is-active" id="t1" role="tabpanel" aria-labelledby="tab-t1">
+          <div>
+            <h3>麻雀・カラオケ・リバーシで自然と笑顔と会話が広がる</h3>
+            <p>
+              同じ趣味を持つ仲間同士で全自動卓を囲む「麻雀」や、大画面モニターと本格DAMで好きな歌を思い切り楽しめる「カラオケ」、気軽に脳トレができる「リバーシ」が大人気。頭や指先を使ったり声を出したりしながら、楽しく交流が生まれます。
+            </p>
+            <div class="tab-badge-list">
+              <span class="tab-badge">全自動麻雀卓</span>
+              <span class="tab-badge">カラオケ（DAM）</span>
+              <span class="tab-badge">リバーシ・ボードゲーム</span>
+              <span class="tab-badge">仲間づくり・交流</span>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <img class="tab-photo-main" src="images/mahjong.webp" alt="全自動麻雀卓を囲んで楽しむ様子" width="1600" height="1067" loading="lazy">
+            <div class="tab-photo-subgrid">
+              <div class="tab-photo-sub">
+                <img src="images/karaoke-room.webp" alt="大画面モニターとDAMを備えたカラオケルーム" width="1600" height="1067" loading="lazy">
+                <span>カラオケルーム</span>
+              </div>
+              <div class="tab-photo-sub">
+                <img src="images/reversi.webp" alt="テーブルで気軽に楽しめるリバーシ" width="1600" height="1067" loading="lazy">
+                <span>リバーシ</span>
+              </div>
+            </div>
+            <strong class="tab-visual-caption">「今日は誰と打とうかな？」が毎朝の楽しみに</strong>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="t2" role="tabpanel" aria-labelledby="tab-t2">
+          <div>
+            <h3>パチンコ・スロットで日常にワクワク感を</h3>
+            <p>
+              「従来のデイサービスのレクリエーションは少し苦手…」という方にも好評なのが、パチンコ・スロットコーナー。懐かしさや集中力を刺激し、前向きなリフレッシュにつながります。
+            </p>
+            <div class="tab-badge-list">
+              <span class="tab-badge">パチンコ</span>
+              <span class="tab-badge">スロット</span>
+              <span class="tab-badge">男性利用者にも好評</span>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <img class="tab-photo-main" src="images/pachinko-slot.webp" alt="施設内のパチンコ・スロットコーナー" width="1600" height="1224" loading="lazy">
+            <strong class="tab-visual-caption">自分のペースで気軽にリフレッシュ</strong>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="t3" role="tabpanel" aria-labelledby="tab-t3">
+          <div>
+            <h3>個別モニター＆ソファで、心地よい自分の時間を</h3>
+            <p>
+              にぎやかに過ごす日もあれば、静かにリラックスしたい日もあります。肘掛け付きのゆったりしたソファと個別モニターを備えたリラックススペースで、動画鑑賞や読書など落ち着いたお一人時間も大切に尊重しています。
+            </p>
+            <div class="tab-badge-list">
+              <span class="tab-badge">読書</span>
+              <span class="tab-badge">動画鑑賞</span>
+              <span class="tab-badge">リラックススペース完備</span>
+              <span class="tab-badge">静養室完備（7.16㎡）</span>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <img class="tab-photo-main" src="images/relax-space.webp" alt="個別モニターとソファを備えたリラックススペース" width="1600" height="1067" loading="lazy">
+            <strong class="tab-visual-caption">無理なく過ごせる居心地の良さ</strong>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="t4" role="tabpanel" aria-labelledby="tab-t4">
+          <div>
+            <h3>看護資格を持つ機能訓練指導員と無理なく運動</h3>
+            <p>
+              127.37㎡の広々とした機能訓練室に、背もたれ付きで腰への負担が少ないエアロバイクなどを備えています。看護資格を持つ機能訓練指導員が、お一人おひとりの体調や目標に合わせた運動をサポートし、自立した毎日の継続を支援します。
+            </p>
+            <div class="tab-badge-list">
+              <span class="tab-badge">エアロバイク・機能訓練</span>
+              <span class="tab-badge">看護職・機能訓練指導員在籍</span>
+              <span class="tab-badge">個浴対応</span>
+            </div>
+          </div>
+          <div class="tab-visual">
+            <img class="tab-photo-main pos-training" src="images/training-space.webp" alt="背もたれ付きエアロバイクとモニターのある機能訓練スペース" width="1437" height="1600" loading="lazy">
+            <strong class="tab-visual-caption">できることを増やし、自立した毎日へ</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facility Photo Gallery -->
+    <section id="gallery" class="section bg-cream">
+      <div class="wrap">
+        <div class="heading">
+          <span class="pill" style="background:#e29e0e;">FACILITY GALLERY</span>
+          <h2>施設・設備のご紹介</h2>
+          <p class="sub">花きりん古河の館内設備を写真でご紹介します。各写真をクリックすると拡大してご覧いただけます。</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-card" data-index="0">
+            <div class="gallery-thumb">
+              <img src="images/exterior.webp" alt="日帰りサービス花きりん古河の施設外観" width="1536" height="1024" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>施設外観</strong>
+              <span>屋根付きエントランスと駐車スペースを完備</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="1">
+            <div class="gallery-thumb">
+              <img src="images/mahjong.webp" alt="全自動麻雀卓で麻雀を楽しむ様子" width="1600" height="1067" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>全自動麻雀卓</strong>
+              <span>仲間と卓を囲みながら楽しく脳トレ・交流</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="2">
+            <div class="gallery-thumb">
+              <img src="images/karaoke-room.webp" alt="大画面モニター付きのカラオケルーム" width="1600" height="1067" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>カラオケルーム</strong>
+              <span>大画面モニターとDAMで思い切りリフレッシュ</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="3">
+            <div class="gallery-thumb">
+              <img src="images/pachinko-slot.webp" alt="パチンコ・スロットコーナー" width="1600" height="1224" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>パチンコ・スロット</strong>
+              <span>懐かしさとワクワク感で気軽に気分転換</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="4">
+            <div class="gallery-thumb">
+              <img src="images/reversi.webp" alt="リバーシの盤面" width="1600" height="1067" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>リバーシ</strong>
+              <span>会話しながら頭と指先を使う定番ボードゲーム</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="5">
+            <div class="gallery-thumb">
+              <img src="images/relax-space.webp" alt="個別モニターとソファのあるリラックススペース" width="1600" height="1067" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>リラックススペース</strong>
+              <span>個別モニター付きソファでゆったり動画鑑賞・読書</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="6">
+            <div class="gallery-thumb">
+              <img class="pos-training" src="images/training-space.webp" alt="背もたれ付きエアロバイクのある機能訓練スペース" width="1437" height="1600" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>機能訓練スペース</strong>
+              <span>背もたれ付きエアロバイクで無理なく体力維持</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="7">
+            <div class="gallery-thumb">
+              <img src="images/individual-bath.webp" alt="手すりとシャワーチェアを備えた清潔な個浴" width="1536" height="1024" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>個浴入浴</strong>
+              <span>手すり・専用チェア完備でお一人ずつ安心入浴</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meal, Bathing & Care Staff -->
+    <section id="quality" class="section bg-sage">
+      <div class="wrap">
+        <div class="heading">
+          <span class="pill">MEAL, BATHING &amp; CARE QUALITY</span>
+          <h2>食べる楽しみ・安心の入浴・ベテラン専門職の体制</h2>
+        </div>
+
+        <div class="split-cards">
+          <article class="info-card">
+            <h3><span class="icon-dot" style="background:#fef3cc;">🍱</span> 複数種類から毎日選べるお食事</h3>
+            <p>
+              お食事も「自分で選ぶ」楽しみのひとつ。花きりん古河では、複数のメニューから毎日お好みの食事をお選びいただけます。
+            </p>
+            <p style="background:var(--cream); padding:12px 16px; border-radius:12px; font-size:14.5px; margin:14px 0 0;">
+              <strong>食費（実費）：1日 650円</strong><br>
+              （内訳：食材料費 500円 ＋ 調理費 150円）
+            </p>
+          </article>
+          <article class="info-card">
+            <h3><span class="icon-dot" style="background:#e4f5d2;">🤝</span> 全員介護福祉士・経験10年以上の体制</h3>
+            <p>
+              楽しさだけでなく、介護の専門性にも妥協しません。介護職員3名全員が<strong>介護福祉士資格を保有・経験10年以上</strong>。認知症介護実践リーダー研修修了者2名・実践者研修修了者1名も在籍し、安心してご利用いただけます。
+            </p>
+            <p style="background:var(--sky-soft); padding:12px 16px; border-radius:12px; font-size:14.5px; margin:14px 0 0;">
+              管理者：新井 康信（介護福祉士）<br>
+              看護職員・機能訓練指導員・生活相談員が連携サポート
+            </p>
+          </article>
+        </div>
+
+        <article class="bath-feature">
+          <img src="images/individual-bath.webp" alt="手すりと介護用シャワーチェアが備わった個浴設備" width="1536" height="1024" loading="lazy">
+          <div>
+            <h3><span class="icon-dot" style="background:#dcf3fd;">🛁</span> プライバシーに配慮した安心の「個浴」対応</h3>
+            <p>
+              ご自宅のお風呂のように落ち着いた雰囲気で、お一人ずつゆっくりご入浴いただける個浴を備えています。浴槽内の手すりや安定したシャワーチェアを完備し、経験豊富なスタッフが体調を確認しながら安全に介助いたします。
+            </p>
+            <p style="background:var(--sky-soft); padding:10px 14px; border-radius:12px; font-size:14px; margin:0;">
+              <strong>設備：</strong>個浴 1台 ／ <strong>算定加算：</strong>入浴介助加算（Ⅰ）対応
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Care Manager & Service Details -->
+    <section id="guide" class="section">
+      <div class="wrap">
+        <div class="heading">
+          <span class="pill" style="background:var(--blue);">SERVICE GUIDE</span>
+          <h2>ご利用案内・事業所概要</h2>
+        </div>
+
+        <div class="cm-box">
+          <div class="cm-head">
+            <strong>日帰りサービス花きりん古河 事業所情報</strong>
+            <span class="chip chip-blue">事業所番号：0870401999</span>
+          </div>
+          <dl class="cm-grid" style="margin:0;">
+            <div class="cm-row">
+              <dt>サービス種別・規模</dt>
+              <dd>通所介護（通常規模型）※介護予防通所介護は非対応</dd>
+            </div>
+            <div class="cm-row">
+              <dt>利用対象・定員</dt>
+              <dd>要介護1〜要介護5 ／ 定員 1日20名</dd>
+            </div>
+            <div class="cm-row">
+              <dt>営業時間 / サービス提供時間</dt>
+              <dd>平日（月〜金）8:00〜18:00 ／ 提供時間 9:00〜16:00（7〜8時間）</dd>
+            </div>
+            <div class="cm-row">
+              <dt>休業日</dt>
+              <dd>土曜日・日曜日・年末年始（1月1日〜1月3日）</dd>
+            </div>
+            <div class="cm-row">
+              <dt>通常の事業実施地域</dt>
+              <dd>茨城県古河市、栃木県野木町、茨城県境町（地域外送迎費徴収なし）</dd>
+            </div>
+            <div class="cm-row">
+              <dt>送迎・入浴・指定</dt>
+              <dd>送迎あり ／ 入浴介助あり（個浴1台）／ 生活保護法第54条の2指定あり</dd>
+            </div>
+            <div class="cm-row">
+              <dt>算定加算</dt>
+              <dd>入浴介助加算（Ⅰ）、介護職員等処遇改善加算（Ⅱ）ロ</dd>
+            </div>
+            <div class="cm-row">
+              <dt>所在地・アクセス</dt>
+              <dd>〒306-0041 茨城県古河市鴻巣599-5（JR古河駅から徒歩約27分・自家用車可）</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="doc-banner">
+          <div class="doc-banner-info">
+            <strong>📄 重要事項説明書・料金表（PDF）</strong>
+            <span>サービス内容・介護保険利用料・加算・その他の費用・相談窓口などの詳細をご確認いただけます。</span>
+          </div>
+          <a href="src/Important_information.pdf" target="_blank" rel="noopener noreferrer" class="btn-doc">重要事項説明書を開く（PDF） ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company & Group -->
+    <section id="company" class="section bg-cream">
+      <div class="wrap">
+        <div class="heading">
+          <span class="pill" style="background:var(--coral);">WELLBEE GROUP</span>
+          <h2>運営会社・姉妹施設</h2>
+        </div>
+
+        <div class="company-cards">
+          <div class="corp-card">
+            <h3>運営法人：ウェルビー株式会社</h3>
+            <ul class="corp-meta">
+              <li><strong>代表者：</strong>代表取締役 菅谷 努（設立：1999年7月7日）</li>
+              <li><strong>本社所在地：</strong>〒306-0016 茨城県古河市古河514番地1</li>
+              <li><strong>連絡先：</strong>TEL 0280-30-8338 ／ FAX 0280-31-3232</li>
+              <li><strong>法人番号：</strong>5050001018874（資本金 1,000万円）</li>
+              <li><strong>理念：</strong>人本主義・地域貢献・総合的な福祉拠点による生涯サービス</li>
+            </ul>
+          </div>
+          <div class="corp-card">
+            <h3>姉妹施設・グループ拠点</h3>
+            <ul class="corp-meta">
+              <li><strong>グループホーム花きりん古河別邸</strong>（古河市古河514-1／定員18名／2003年開設／協力医療機関：山中医院）</li>
+              <li><strong>WELLBEE Group 守谷拠点：</strong>守谷在宅介護センター 花きりん、ダン・デ・らいおん、D-works、花きりんKids、花きりんJunior</li>
+              <li>
+                <a href="https://wellbee.biz/" target="_blank" rel="noopener noreferrer">WELLBEE Group 公式サイト ↗</a> ／
+                <a href="https://sites.google.com/wellbee.biz/wellbee-group-recruit/" target="_blank" rel="noopener noreferrer">採用サイト ↗</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="contact-card">
+          <h2>見学・ご利用のご相談はお気軽にどうぞ</h2>
+          <p style="margin:0; color:var(--ink-muted);">ご本人様・ご家族様・ケアマネジャー様からのお問い合わせを心よりお待ちしております。</p>
+          <p class="tel-display">TEL. <a href="tel:0280337301">0280-33-7301</a></p>
+          <p style="margin:0 0 18px; font-size:14.5px; color:var(--ink-muted);">
+            FAX：0280-33-7302 ／ 受付：平日 8:00〜18:00（常設の相談・苦情窓口：平日 9:00〜17:00）
+          </p>
+          <a href="tel:0280337301" class="btn-pill btn-yellow">今すぐ電話で問い合わせる</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p style="margin:0 0 6px;">日帰りサービス花きりん古河（運営：ウェルビー株式会社）｜ 〒306-0041 茨城県古河市鴻巣599-5</p>
+    <p style="margin:0;">
+      © ウェルビー株式会社 ALL RIGHTS RESERVED. ｜
+      <a href="src/Important_information.pdf" target="_blank" rel="noopener noreferrer">重要事項説明書（PDF）</a> ｜
+      <a href="https://wellbee.biz/" target="_blank" rel="noopener noreferrer">WELLBEE Group</a>
+    </p>
+  </footer>
+
+  <!-- Mobile Bottom Sticky Bar -->
+  <div class="mobile-sticky-bar" aria-label="クイックアクション">
+    <a href="tel:0280337301" class="sp-tel">📞 電話で相談</a>
+    <a href="#gallery" class="sp-gallery">📷 施設写真を見る</a>
+  </div>
+
+  <!-- Photo Lightbox -->
+  <dialog class="lightbox" id="photoLightbox" aria-labelledby="lightboxTitle">
+    <div class="lightbox-top">
+      <span class="lightbox-title" id="lightboxTitle"></span>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="閉じる">×</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="">
+    </div>
+    <div class="lightbox-foot">
+      <span id="lightboxDesc"></span>
+      <div class="lightbox-nav">
+        <button type="button" id="lightboxPrev">← 前へ</button>
+        <button type="button" id="lightboxNext">次へ →</button>
+      </div>
+    </div>
+  </dialog>
 
   <script>
-    const cards = document.querySelectorAll('.card');
-    const frame = document.getElementById('previewFrame');
-    const title = document.getElementById('viewerTitle');
-
-    cards.forEach(card => {
-      card.addEventListener('click', (e) => {
-        if (e.target.tagName === 'A') return;
-        cards.forEach(c => {
-          c.classList.remove('is-active');
-          c.querySelector('.card-actions span').textContent = 'クリックして切替';
-        });
-        card.classList.add('is-active');
-        card.querySelector('.card-actions span').textContent = 'プレビュー表示中';
-        frame.src = card.dataset.src;
-        title.textContent = card.dataset.label;
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileNav = document.getElementById('mobileNav');
+    menuToggle.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.textContent = open ? '✕' : '☰';
+    });
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '☰';
       });
     });
 
-    const vpDesktop = document.getElementById('vpDesktop');
-    const vpMobile = document.getElementById('vpMobile');
-    vpDesktop.addEventListener('click', () => {
-      frame.classList.remove('is-mobile');
-      vpDesktop.classList.add('is-active');
-      vpMobile.classList.remove('is-active');
+    // Activity Tabs
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabs.forEach(b => {
+          b.classList.remove('is-active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        panels.forEach(p => p.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById(btn.dataset.tab).classList.add('is-active');
+      });
     });
-    vpMobile.addEventListener('click', () => {
-      frame.classList.add('is-mobile');
-      vpMobile.classList.add('is-active');
-      vpDesktop.classList.remove('is-active');
+
+    // Gallery Lightbox
+    const galleryItems = [
+      { src: 'images/exterior.webp', title: '施設外観', desc: '屋根付きエントランスと駐車スペースを完備しています。' },
+      { src: 'images/mahjong.webp', title: '全自動麻雀卓', desc: '仲間と卓を囲みながら楽しく脳トレ・交流ができます。' },
+      { src: 'images/karaoke-room.webp', title: 'カラオケルーム', desc: '大画面モニターと本格DAMで思い切り歌ってリフレッシュ。' },
+      { src: 'images/pachinko-slot.webp', title: 'パチンコ・スロット', desc: '懐かしさとワクワク感で気軽に気分転換いただけます。' },
+      { src: 'images/reversi.webp', title: 'リバーシ', desc: '会話しながら頭と指先を使う定番のボードゲームです。' },
+      { src: 'images/relax-space.webp', title: 'リラックススペース', desc: '個別モニター付きソファでゆったり動画鑑賞や読書を楽しめます。' },
+      { src: 'images/training-space.webp', title: '機能訓練スペース', desc: '背もたれ付きエアロバイクで無理なく下肢筋力・体力を維持できます。' },
+      { src: 'images/individual-bath.webp', title: '個浴入浴', desc: '手すり・専用シャワーチェア完備でお一人ずつ安心してご入浴いただけます。' }
+    ];
+
+    const lightbox = document.getElementById('photoLightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxDesc = document.getElementById('lightboxDesc');
+    let currentIndex = 0;
+
+    function showPhoto(index) {
+      currentIndex = (index + galleryItems.length) % galleryItems.length;
+      const item = galleryItems[currentIndex];
+      lightboxImg.src = item.src;
+      lightboxImg.alt = item.title;
+      lightboxTitle.textContent = `${item.title}（${currentIndex + 1} / ${galleryItems.length}）`;
+      lightboxDesc.textContent = item.desc;
+    }
+
+    document.querySelectorAll('.gallery-card').forEach(card => {
+      card.addEventListener('click', () => {
+        showPhoto(Number(card.dataset.index));
+        lightbox.showModal();
+      });
+    });
+
+    document.getElementById('lightboxClose').addEventListener('click', () => lightbox.close());
+    document.getElementById('lightboxPrev').addEventListener('click', () => showPhoto(currentIndex - 1));
+    document.getElementById('lightboxNext').addEventListener('click', () => showPhoto(currentIndex + 1));
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.close();
+    });
+
+    lightbox.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') showPhoto(currentIndex - 1);
+      if (e.key === 'ArrowRight') showPhoto(currentIndex + 1);
     });
   </script>
 </body>
