@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>日帰りサービス花きりん古河｜自分で選ぶと毎日が前向きになる（ウェルビー株式会社）</title>
-  <meta name="description" content="茨城県古河市のデイサービス「日帰りサービス花きりん古河」。麻雀・パチンコ・スロット・カラオケ・リバーシ・読書・動画鑑賞・運動から毎日自分で選べる楽しさと、複数メニューのお食事、安心の個浴、経験10年以上の介護福祉士による安心サポート。">
+  <meta name="description" content="茨城県古河市のデイサービス「日帰りサービス花きりん古河」。麻雀・パチンコ・スロット・カラオケ・囲碁・将棋・塗り絵・脳トレ・読書・動画鑑賞・運動から毎日自分で選べる楽しさと、約20種類のメニューから選べるお食事、安心の個浴、全員介護福祉士による安心サポート。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="日帰りサービス花きりん古河｜自分で選ぶと毎日が前向きになる">
-  <meta property="og:description" content="茨城県古河市のデイサービス（通所介護）。選べる多彩なアクティビティ、毎日選べる昼食、経験10年以上の介護福祉士による安心ケア。">
+  <meta property="og:description" content="茨城県古河市のデイサービス（通所介護）。選べる多彩なアクティビティ、約20種類のメニューから毎日選べる昼食、全員介護福祉士による安心ケア。">
   <meta property="og:image" content="images/exterior.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -520,11 +520,65 @@
       color: var(--ink);
     }
 
+    /* Extra Recreation Banner */
+    .rec-extra-box {
+      margin-top: 24px;
+      background: linear-gradient(135deg, var(--cream) 0%, var(--sage) 100%);
+      border: 2px solid #e2ecd2;
+      border-radius: 20px;
+      padding: 22px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .rec-extra-text {
+      flex: 1 1 320px;
+    }
+    .rec-extra-text h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .rec-extra-text p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .rec-extra-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .rec-extra-tag {
+      background: #fff;
+      border: 1.5px solid #dce6cb;
+      border-radius: 999px;
+      padding: 7px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      box-shadow: 0 3px 10px rgba(40, 50, 30, 0.04);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
     /* Facility Photo Gallery */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 16px;
+    }
+    .gallery-card.is-wide {
+      grid-column: span 2;
+    }
+    .gallery-card.is-wide .gallery-thumb {
+      aspect-ratio: 16 / 9;
     }
     .gallery-card {
       background: #fff;
@@ -562,6 +616,12 @@
     }
     .gallery-thumb img.pos-training {
       object-position: center 45%;
+    }
+    .gallery-thumb img.pos-drink {
+      object-position: center 38%;
+    }
+    .gallery-thumb img.pos-toilet {
+      object-position: center 55%;
     }
     .gallery-body {
       padding: 12px 14px 14px;
@@ -674,6 +734,8 @@
       border-radius: 20px;
       padding: 28px;
       border: 1px solid #e3e8d8;
+      display: flex;
+      flex-direction: column;
     }
     .info-card h3 {
       margin: 0 0 12px;
@@ -874,6 +936,12 @@
       .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+      .gallery-card.is-wide {
+        grid-column: span 1;
+      }
+      .gallery-card.is-wide .gallery-thumb {
+        aspect-ratio: 3 / 2;
+      }
     }
 
     @media (max-width: 820px) {
@@ -941,13 +1009,6 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="#top" class="brand">
-        <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true">
-          <rect width="64" height="64" rx="16" fill="#fff8de"/>
-          <path d="M25 53 L27 30 C23 29 19 25 19 20 C19 15 24 12 31 13 L35 9 C36 7 39 9 38 12 L37 15 C41 17 42 20 42 23 C42 27 39 30 35 31 L37 53 Z" fill="#ffe135" stroke="#5a4510" stroke-width="2.2"/>
-          <circle cx="27" cy="20" r="2.2" fill="#2b2f33"/>
-          <circle cx="32" cy="37" r="3.4" fill="#e54e47"/>
-          <circle cx="31" cy="46" r="3" fill="#7cb518"/>
-        </svg>
         <div class="brand-title">
           <small>古河市の通所介護｜ウェルビー株式会社</small>
           <strong><span class="g-green">花</span><span class="g-yellow">き</span><span class="g-blue">り</span><span class="g-coral">ん</span>古河</strong>
@@ -983,12 +1044,12 @@
         <div class="hero-chips">
           <span class="chip chip-green">2026年7月7日 開設</span>
           <span class="chip chip-blue">茨城県古河市鴻巣</span>
-          <span class="chip chip-coral">定員20名・平日営業</span>
+          <span class="chip chip-coral">定員20名・月曜～金曜営業（祝日も営業）</span>
         </div>
         <h1><mark>自分で選ぶ</mark>と、<br>毎日が前向きになる。</h1>
         <p class="hero-sub">
-          麻雀・パチンコ・スロット・カラオケ・リバーシ・読書・動画鑑賞・運動。<br>
-          複数メニューから毎日選べるお食事と、全員介護福祉士（経験10年以上）の安心ケアで、「また明日も行きたい」と思えるデイサービスを目指しています。
+          麻雀・パチンコ・スロット・カラオケ・囲碁・将棋・塗り絵・脳トレ・読書・動画鑑賞・運動。<br>
+          約20種類のメニューから毎日選べるお食事と、全員介護福祉士の安心ケアで、「また明日も行きたい」と思えるデイサービスを目指しています。
         </p>
         <div class="hero-btns">
           <a href="#contact" class="btn-pill btn-yellow">電話で相談・見学予約</a>
@@ -1002,7 +1063,7 @@
           <span class="hero-photo-caption">雨の日も安心な屋根付きエントランス</span>
         </div>
         <div class="hero-highlights">
-          <div class="hero-mini-tag t-green">🀄 麻雀・リバーシで楽しく交流</div>
+          <div class="hero-mini-tag t-green">🀄 麻雀・囲碁・将棋で楽しく交流</div>
           <div class="hero-mini-tag t-yellow">🎰 パチンコ・スロットで気分転換</div>
           <div class="hero-mini-tag t-coral">🎤 本格DAMカラオケ＆動画鑑賞</div>
           <div class="hero-mini-tag t-blue">🛁 安心の個浴＆毎日選べる昼食</div>
@@ -1022,19 +1083,19 @@
     <div class="metrics-grid">
       <div class="metric-card">
         <span class="num">100%</span>
-        <span class="lbl">介護職員全員が介護福祉士<br>（全員 経験10年以上）</span>
+        <span class="lbl">介護職員全員が<br>介護福祉士資格を保有</span>
       </div>
       <div class="metric-card">
-        <span class="num">7種類+</span>
+        <span class="num">10種類+</span>
         <span class="lbl">その日の気分で選べる<br>多彩なアクティビティ</span>
       </div>
       <div class="metric-card">
-        <span class="num">650円</span>
-        <span class="lbl">複数メニューから毎日選べる<br>こだわりの昼食（実費）</span>
+        <span class="num">900円</span>
+        <span class="lbl">約20種類のメニューに加え<br>ドリンク・おやつも選べる</span>
       </div>
       <div class="metric-card">
-        <span class="num">127㎡</span>
-        <span class="lbl">定員20名でゆったり過ごせる<br>食堂・機能訓練室</span>
+        <span class="num">20名</span>
+        <span class="lbl">ゆったり過ごせる定員制<br>月曜～金曜営業（祝日も営業）</span>
       </div>
     </div>
   </div>
@@ -1058,14 +1119,15 @@
 
         <div class="tab-panel is-active" id="t1" role="tabpanel" aria-labelledby="tab-t1">
           <div>
-            <h3>麻雀・カラオケ・リバーシで自然と笑顔と会話が広がる</h3>
+            <h3>麻雀・カラオケや囲碁・将棋で自然と笑顔と会話が広がる</h3>
             <p>
-              同じ趣味を持つ仲間同士で全自動卓を囲む「麻雀」や、大画面モニターと本格DAMで好きな歌を思い切り楽しめる「カラオケ」、気軽に脳トレができる「リバーシ」が大人気。頭や指先を使ったり声を出したりしながら、楽しく交流が生まれます。
+              同じ趣味を持つ仲間同士で全自動卓を囲む「麻雀」や、大画面モニターと本格DAMで好きな歌を思い切り楽しめる「カラオケ」が大人気。囲碁、将棋、塗り絵、脳トレ等もご用意しており、頭や指先を使ったり声を出したりしながら、楽しく交流が生まれます。
             </p>
             <div class="tab-badge-list">
               <span class="tab-badge">全自動麻雀卓</span>
               <span class="tab-badge">カラオケ（DAM）</span>
-              <span class="tab-badge">リバーシ・ボードゲーム</span>
+              <span class="tab-badge">囲碁・将棋</span>
+              <span class="tab-badge">塗り絵・脳トレ</span>
               <span class="tab-badge">仲間づくり・交流</span>
             </div>
           </div>
@@ -1077,11 +1139,11 @@
                 <span>カラオケルーム</span>
               </div>
               <div class="tab-photo-sub">
-                <img src="images/reversi.webp" alt="テーブルで気軽に楽しめるリバーシ" width="1600" height="1067" loading="lazy">
-                <span>リバーシ</span>
+                <img src="images/interior-floor.webp" alt="麻雀卓やテーブル席を備えた明るく広々とした施設内観" width="1024" height="768" loading="lazy">
+                <span>施設内観（フロア）</span>
               </div>
             </div>
-            <strong class="tab-visual-caption">「今日は誰と打とうかな？」が毎朝の楽しみに</strong>
+            <strong class="tab-visual-caption">「今日は何をしようかな？」が毎朝の楽しみに</strong>
           </div>
         </div>
 
@@ -1126,7 +1188,7 @@
           <div>
             <h3>看護資格を持つ機能訓練指導員と無理なく運動</h3>
             <p>
-              127.37㎡の広々とした機能訓練室に、背もたれ付きで腰への負担が少ないエアロバイクなどを備えています。看護資格を持つ機能訓練指導員が、お一人おひとりの体調や目標に合わせた運動をサポートし、自立した毎日の継続を支援します。
+              背もたれ付きで腰への負担が少ないエアロバイクなどを備えています。看護資格を持つ機能訓練指導員が、お一人おひとりの体調や目標に合わせた運動をサポートし、自立した毎日の継続を支援します。
             </p>
             <div class="tab-badge-list">
               <span class="tab-badge">エアロバイク・機能訓練</span>
@@ -1137,6 +1199,19 @@
           <div class="tab-visual">
             <img class="tab-photo-main pos-training" src="images/training-space.webp" alt="背もたれ付きエアロバイクとモニターのある機能訓練スペース" width="1437" height="1600" loading="lazy">
             <strong class="tab-visual-caption">できることを増やし、自立した毎日へ</strong>
+          </div>
+        </div>
+
+        <div class="rec-extra-box">
+          <div class="rec-extra-text">
+            <h3>✨ 囲碁、将棋、塗り絵、脳トレ等もご用意しております</h3>
+            <p>テーブルでじっくり楽しめる定番のレクリエーションも充実。その日の気分に合わせて自由に過ごしていただけます。</p>
+          </div>
+          <div class="rec-extra-tags" aria-label="その他のレクリエーション">
+            <span class="rec-extra-tag">⚫ 囲碁</span>
+            <span class="rec-extra-tag">☖ 将棋</span>
+            <span class="rec-extra-tag">🎨 塗り絵</span>
+            <span class="rec-extra-tag">🧩 脳トレ</span>
           </div>
         </div>
       </div>
@@ -1152,7 +1227,7 @@
         </div>
 
         <div class="gallery-grid" id="galleryGrid">
-          <button type="button" class="gallery-card" data-index="0">
+          <button type="button" class="gallery-card is-wide" data-index="0">
             <div class="gallery-thumb">
               <img src="images/exterior.webp" alt="日帰りサービス花きりん古河の施設外観" width="1536" height="1024" loading="lazy">
             </div>
@@ -1162,7 +1237,17 @@
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="1">
+          <button type="button" class="gallery-card is-wide" data-index="1">
+            <div class="gallery-thumb">
+              <img src="images/interior-floor.webp" alt="明るく広々とした花きりん古河の施設内観フロア" width="1024" height="768" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>施設内観（フロア）</strong>
+              <span>明るく落ち着いた空間に麻雀卓やテーブル席をゆったり配置</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="2">
             <div class="gallery-thumb">
               <img src="images/mahjong.webp" alt="全自動麻雀卓で麻雀を楽しむ様子" width="1600" height="1067" loading="lazy">
             </div>
@@ -1172,7 +1257,7 @@
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="2">
+          <button type="button" class="gallery-card" data-index="3">
             <div class="gallery-thumb">
               <img src="images/karaoke-room.webp" alt="大画面モニター付きのカラオケルーム" width="1600" height="1067" loading="lazy">
             </div>
@@ -1182,7 +1267,7 @@
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="3">
+          <button type="button" class="gallery-card" data-index="4">
             <div class="gallery-thumb">
               <img src="images/pachinko-slot.webp" alt="パチンコ・スロットコーナー" width="1600" height="1224" loading="lazy">
             </div>
@@ -1192,17 +1277,17 @@
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="4">
+          <button type="button" class="gallery-card" data-index="5">
             <div class="gallery-thumb">
-              <img src="images/reversi.webp" alt="リバーシの盤面" width="1600" height="1067" loading="lazy">
+              <img class="pos-drink" src="images/drink-server.webp" alt="ソフトドリンクやコーヒー、お茶を選べる施設内のドリンクサーバー" width="681" height="1024" loading="lazy">
             </div>
             <div class="gallery-body">
-              <strong>リバーシ</strong>
-              <span>会話しながら頭と指先を使う定番ボードゲーム</span>
+              <strong>ドリンクサーバー</strong>
+              <span>ソフトドリンクやコーヒーなどお好みの飲み物をご用意</span>
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="5">
+          <button type="button" class="gallery-card" data-index="6">
             <div class="gallery-thumb">
               <img src="images/relax-space.webp" alt="個別モニターとソファのあるリラックススペース" width="1600" height="1067" loading="lazy">
             </div>
@@ -1212,7 +1297,7 @@
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="6">
+          <button type="button" class="gallery-card" data-index="7">
             <div class="gallery-thumb">
               <img class="pos-training" src="images/training-space.webp" alt="背もたれ付きエアロバイクのある機能訓練スペース" width="1437" height="1600" loading="lazy">
             </div>
@@ -1222,13 +1307,23 @@
             </div>
           </button>
 
-          <button type="button" class="gallery-card" data-index="7">
+          <button type="button" class="gallery-card" data-index="8">
             <div class="gallery-thumb">
               <img src="images/individual-bath.webp" alt="手すりとシャワーチェアを備えた清潔な個浴" width="1536" height="1024" loading="lazy">
             </div>
             <div class="gallery-body">
               <strong>個浴入浴</strong>
               <span>手すり・専用チェア完備でお一人ずつ安心入浴</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-index="9">
+            <div class="gallery-thumb">
+              <img class="pos-toilet" src="images/interior-toilet.webp" alt="手すりや温水洗浄便座、呼出ボタンを備えた清潔なお手洗い" width="768" height="1024" loading="lazy">
+            </div>
+            <div class="gallery-body">
+              <strong>施設内観（お手洗い）</strong>
+              <span>手すり・温水洗浄便座・呼出ボタン完備で安心の設計</span>
             </div>
           </button>
         </div>
@@ -1240,28 +1335,28 @@
       <div class="wrap">
         <div class="heading">
           <span class="pill">MEAL, BATHING &amp; CARE QUALITY</span>
-          <h2>食べる楽しみ・安心の入浴・ベテラン専門職の体制</h2>
+          <h2>食べる楽しみ・安心の入浴・専門職の体制</h2>
         </div>
 
         <div class="split-cards">
           <article class="info-card">
-            <h3><span class="icon-dot" style="background:#fef3cc;">🍱</span> 複数種類から毎日選べるお食事</h3>
+            <h3><span class="icon-dot" style="background:#fef3cc;">🍱</span> 約20種類のメニューから毎日選べるお食事</h3>
             <p>
-              お食事も「自分で選ぶ」楽しみのひとつ。花きりん古河では、複数のメニューから毎日お好みの食事をお選びいただけます。
+              お食事も「自分で選ぶ」楽しみのひとつ。花きりん古河では、約20種類のメニューから毎日お好みの食事をお選びいただけるほか、ドリンクやおやつもお選びいただけます。
             </p>
-            <p style="background:var(--cream); padding:12px 16px; border-radius:12px; font-size:14.5px; margin:14px 0 0;">
-              <strong>食費（実費）：1日 650円</strong><br>
-              （内訳：食材料費 500円 ＋ 調理費 150円）
+            <p style="background:var(--cream); padding:12px 16px; border-radius:12px; font-size:14.5px; margin:auto 0 0;">
+              <strong>食事費（実費）：1日 900円</strong><br>
+              約20種類のメニューに加え、ドリンクやおやつもお選びいただけます。<br>
+              <span style="font-size:13px; color:var(--ink-muted);">（内訳：昼食食材料費 500円 ＋ 調理費 150円 ＋ ドリンクバー 150円 ＋ おやつ 100円）</span>
             </p>
           </article>
           <article class="info-card">
-            <h3><span class="icon-dot" style="background:#e4f5d2;">🤝</span> 全員介護福祉士・経験10年以上の体制</h3>
+            <h3><span class="icon-dot" style="background:#e4f5d2;">🤝</span> 全員介護福祉士</h3>
             <p>
-              楽しさだけでなく、介護の専門性にも妥協しません。介護職員3名全員が<strong>介護福祉士資格を保有・経験10年以上</strong>。認知症介護実践リーダー研修修了者2名・実践者研修修了者1名も在籍し、安心してご利用いただけます。
+              楽しさだけでなく、介護の専門性にも妥協しません。介護職員全員が<strong>介護福祉士資格を保有</strong>しており、日々のケアやレクリエーションを安心してご利用いただけます。
             </p>
-            <p style="background:var(--sky-soft); padding:12px 16px; border-radius:12px; font-size:14.5px; margin:14px 0 0;">
-              管理者：新井 康信（介護福祉士）<br>
-              看護職員・機能訓練指導員・生活相談員が連携サポート
+            <p style="background:var(--sage); padding:12px 16px; border-radius:12px; font-size:14.5px; margin:auto 0 0;">
+              認知症介護実践リーダー研修修了者2名・実践者研修修了者1名も在籍し、お一人おひとりに寄り添ったケアを行っています。
             </p>
           </article>
         </div>
@@ -1274,7 +1369,7 @@
               ご自宅のお風呂のように落ち着いた雰囲気で、お一人ずつゆっくりご入浴いただける個浴を備えています。浴槽内の手すりや安定したシャワーチェアを完備し、経験豊富なスタッフが体調を確認しながら安全に介助いたします。
             </p>
             <p style="background:var(--sky-soft); padding:10px 14px; border-radius:12px; font-size:14px; margin:0;">
-              <strong>設備：</strong>個浴 1台 ／ <strong>算定加算：</strong>入浴介助加算（Ⅰ）対応
+              <strong>設備：</strong>個浴 1台 ／ <strong>算定加算：</strong>詳しくはお問合せください
             </p>
           </div>
         </article>
@@ -1297,15 +1392,15 @@
           <dl class="cm-grid" style="margin:0;">
             <div class="cm-row">
               <dt>サービス種別・規模</dt>
-              <dd>通所介護（通常規模型）※介護予防通所介護は非対応</dd>
+              <dd>通所介護（通常規模型）</dd>
             </div>
             <div class="cm-row">
               <dt>利用対象・定員</dt>
-              <dd>要介護1〜要介護5 ／ 定員 1日20名</dd>
+              <dd>要介護1〜要介護5、要支援1～要支援2（古河市のみ対象） ／ 定員 1日20名</dd>
             </div>
             <div class="cm-row">
               <dt>営業時間 / サービス提供時間</dt>
-              <dd>平日（月〜金）8:00〜18:00 ／ 提供時間 9:00〜16:00（7〜8時間）</dd>
+              <dd>月～金（祝日も営業） 8:00〜18:00 ／ 提供時間 9:00〜16:00（7〜8時間）</dd>
             </div>
             <div class="cm-row">
               <dt>休業日</dt>
@@ -1316,12 +1411,12 @@
               <dd>茨城県古河市、栃木県野木町、茨城県境町（地域外送迎費徴収なし）</dd>
             </div>
             <div class="cm-row">
-              <dt>送迎・入浴・指定</dt>
-              <dd>送迎あり ／ 入浴介助あり（個浴1台）／ 生活保護法第54条の2指定あり</dd>
+              <dt>送迎・入浴</dt>
+              <dd>送迎あり ／ 入浴介助あり（個浴1台）</dd>
             </div>
             <div class="cm-row">
               <dt>算定加算</dt>
-              <dd>入浴介助加算（Ⅰ）、介護職員等処遇改善加算（Ⅱ）ロ</dd>
+              <dd>詳しくはお問合せください</dd>
             </div>
             <div class="cm-row">
               <dt>所在地・アクセス</dt>
@@ -1382,7 +1477,7 @@
           <p style="margin:0; color:var(--ink-muted);">ご本人様・ご家族様・ケアマネジャー様からのお問い合わせを心よりお待ちしております。</p>
           <p class="tel-display">TEL. <a href="tel:0280337301">0280-33-7301</a></p>
           <p style="margin:0 0 18px; font-size:14.5px; color:var(--ink-muted);">
-            FAX：0280-33-7302 ／ 受付：平日 8:00〜18:00（常設の相談・苦情窓口：平日 9:00〜17:00）
+            FAX：0280-33-7302 ／ 受付：月～金（祝日も営業） 8:00〜18:00（常設の相談・苦情窓口：月～金 9:00〜17:00）
           </p>
           <a href="tel:0280337301" class="btn-pill btn-yellow">今すぐ電話で問い合わせる</a>
         </div>
@@ -1459,13 +1554,15 @@
     // Gallery Lightbox
     const galleryItems = [
       { src: 'images/exterior.webp', title: '施設外観', desc: '屋根付きエントランスと駐車スペースを完備しています。' },
+      { src: 'images/interior-floor.webp', title: '施設内観（フロア）', desc: '明るく落ち着いた空間に麻雀卓やテーブル席をゆったり配置しています。' },
       { src: 'images/mahjong.webp', title: '全自動麻雀卓', desc: '仲間と卓を囲みながら楽しく脳トレ・交流ができます。' },
       { src: 'images/karaoke-room.webp', title: 'カラオケルーム', desc: '大画面モニターと本格DAMで思い切り歌ってリフレッシュ。' },
       { src: 'images/pachinko-slot.webp', title: 'パチンコ・スロット', desc: '懐かしさとワクワク感で気軽に気分転換いただけます。' },
-      { src: 'images/reversi.webp', title: 'リバーシ', desc: '会話しながら頭と指先を使う定番のボードゲームです。' },
+      { src: 'images/drink-server.webp', title: 'ドリンクサーバー', desc: 'ソフトドリンクやアイスコーヒー、お茶などお好みの飲み物をお楽しみいただけます。' },
       { src: 'images/relax-space.webp', title: 'リラックススペース', desc: '個別モニター付きソファでゆったり動画鑑賞や読書を楽しめます。' },
       { src: 'images/training-space.webp', title: '機能訓練スペース', desc: '背もたれ付きエアロバイクで無理なく下肢筋力・体力を維持できます。' },
-      { src: 'images/individual-bath.webp', title: '個浴入浴', desc: '手すり・専用シャワーチェア完備でお一人ずつ安心してご入浴いただけます。' }
+      { src: 'images/individual-bath.webp', title: '個浴入浴', desc: '手すり・専用シャワーチェア完備でお一人ずつ安心してご入浴いただけます。' },
+      { src: 'images/interior-toilet.webp', title: '施設内観（お手洗い）', desc: '手すり・温水洗浄便座・呼出ボタンを備えた清潔で安心な設計です。' }
     ];
 
     const lightbox = document.getElementById('photoLightbox');
